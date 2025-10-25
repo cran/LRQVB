@@ -1,0 +1,12 @@
+40a1b1576e8a3016ecee6e9169f704c5 *DESCRIPTION
+f793218765676a8bf04d3126079c4313 *LICENSE
+b2d515fdc001c61ff584b5ba69d847a7 *NAMESPACE
+5d5622e83592cbeefb3b0a5e3a55a7a3 *R/RcppExports.R
+ca78059b7f604a3cb39dad7ce034cd47 *R/lr_qvb_global.R
+af6b3114548aaa79bcbe6e57a48df6e1 *R/lr_qvb_local.R
+4ff94734a06eb2df73827c1ebc4c3dc4 *R/lrqvb.R
+898d9652ff4d7818e0b4b6e1facafb08 *man/lr_qvb_global.Rd
+5cd7993acb59b9e0774bbb954e0c1f5f *man/lr_qvb_local.Rd
+a04dfb3da02c8608189bd11388d49a86 *man/vbms.Rd
+efdb235693c45d12104ccee9e096bf40 *src/RcppExports.cpp
+d3a241d63609734fbf5d8757411adf02 *src/arma_func.cpp
